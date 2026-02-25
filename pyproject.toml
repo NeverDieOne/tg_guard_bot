@@ -1,0 +1,8 @@
+[project]
+name = "telegram-guard"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "environs>=14.6.0",
+    "python-telegram-bot[callback-data]>=22.6",
+]
